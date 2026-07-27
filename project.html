@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thirumaleswari Alluri — Portfolio</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <div class="brand-name">Thirumaleswari Alluri</div>
+    <nav>
+      <a href="home.html" class="nav-link">Home</a>
+      <a href="about .html" class="nav-link active">About</a>
+      <a href="project.html" class="nav-link">Projects</a>
+      <a href="github.html" class="nav-link">GitHub</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <button class="theme-toggle" id="themeToggleBtn" aria-label="Toggle Theme">
+        <i class="fa-regular fa-moon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Main Projects Content -->
+  <main class="container">
+    <section id="projects" class="projects-section">
+      <h1 class="section-title">Projects</h1>
+
+      <div class="projects-grid">
+        
+        <!-- Project Card 1 -->
+        <div class="project-card">
+          <div class="project-img-wrapper">
+            <!-- Replace image src with your actual project thumbnail -->
+            <img src="urban.jpg" alt="Urban Traffic" class="project-img">
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Urban Traffic Congestion & Demand Forecasting</h3>
+            <p class="project-description">
+              Developed a data analytics project to analyze urban traffic patterns and forecast future traffic demand using historical transportation data. Applied Python, SQL, and data visualization techniques to identify congestion trends and predict peak traffic periods. Created interactive dashboards to provide actionable insights for improving traffic management and urban planning.
+            </p>
+            <div class="project-tags">
+              • Python(Pandas) • Power BI 
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="project-card">
+          <div class="project-img-wrapper">
+            <img src="weather.jpg" alt="Weather Prediction" class="project-img">
+          </div>
+          <div class="project-content">
+            <h3 class="project-title"> Weather Prediction</h3>
+            <p class="project-description">
+              Developed a weather prediction project that analyzes historical weather data to forecast future weather conditions. Used Python and machine learning techniques to predict temperature, rainfall, and other weather parameters with improved accuracy. Built interactive visualizations to help users understand weather trends and support better planning and decision-making.
+            </p>
+            <div class="project-tags">
+              • Python • Streamlit • APIs • JSON
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="project-card">
+          <div class="project-img-wrapper">
+            <img src="e-commerce.jpg" alt="E-Commerce Sales Analysis " class="project-img">
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">E-Commerce Sales Analysis </h3>
+            <p class="project-description">
+              Analyzed e-commerce sales data using Python, SQL, and Excel to identify sales trends, customer behavior, and top-performing products. Created interactive dashboards and visualizations to provide actionable insights for improving business performance and decision-making.
+            </p>
+            <div class="project-tags">
+              • Excel • Power BI 
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+</body>
+</html>

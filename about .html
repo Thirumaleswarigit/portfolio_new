@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thirumaleswari Alluri — Portfolio</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <div class="brand-name">Thirumaleswari Alluri</div>
+    <nav>
+      <a href="home.html" class="nav-link">Home</a>
+      <a href="about .html" class="nav-link active">About</a>
+      <a href="project.html" class="nav-link">Projects</a>
+      <a href="github.html" class="nav-link">GitHub</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <button class="theme-toggle" id="themeToggleBtn" aria-label="Toggle Theme">
+        <i class="fa-regular fa-moon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="container">
+    <section id="about" class="about-section">
+      
+      <!-- Left Card: About Me Profile -->
+      <div class="card about-card">
+        <div class="avatar-wrapper">
+          <!-- Replace profile.jpg with your own image path -->
+          <img src="c:\Users\allur\Pictures\photo1.jpg" alt="Thirumaleswari Profile" class="avatar-img">
+        </div>
+        
+        <h2>About Me</h2>
+        
+        <p class="about-text">
+          I am a passionate and detail-oriented Computer Science graduate with a strong interest in data analytics and problem-solving. I have hands-on experience with Python, SQL, Excel, Tableau, and Power BI for data analysis and visualization. I enjoy transforming raw data into meaningful insights that support informed business decisions. I am eager to continuously learn, grow, and contribute to an organization's success as a Data Analyst.
+        </p>
+
+        <!-- Tech Skill Pills -->
+        <div class="pills-container">
+          <span class="pill">Python</span>
+          <!-- <span class="pill">Spring Boot</span> -->
+          <span class="pill">MySQL/SQL</span>
+          <span class="pill">NumPy/Pandas/Matplotlib</span>
+          <span class="pill">Excel/Power BI</span>
+          <!-- <span class="pill"></span> -->
+        </div>
+
+        <!-- Download Resume Button -->
+        <a href="ALLURI THIRUMALESWARI ANALYST .pdf" class="btn btn-resume">
+          <i class="fa-solid fa-file-lines"></i>
+          Download Resume
+        </a>
+      </div>
+
+      <!-- Right Column: Education & Skills -->
+      <div class="right-column">
+        
+        <!-- Education Card -->
+        <div class="card education-card">
+          <h3>
+            <i class="fa-solid fa-graduation-cap"></i> Education
+          </h3>
+          <ul class="info-list">
+            <li>
+              <strong>B.Tech in CSE</strong> — Malineni Lakshmaiah Womens Engineering College • CGPA 8.4
+            </li>
+            <li>
+              <strong>Intermediate (Maths)</strong> — Sri Prathibha Junior College • GPA 8.75
+            </li>
+            <li>
+              <strong>Secondary School</strong> — Viswabharathi High School, Sangam • GPA 8.2
+            </li>
+          </ul>
+        </div>
+
+        <!-- Skills Card -->
+        <div class="card skills-card">
+          <h3>
+            <i class="fa-solid fa-code"></i> Skills
+          </h3>
+          <ul class="skills-list">
+            <li>
+              <i class="fa-regular fa-square-check skill-icon"></i>
+              <span><strong>Programming:</strong> Python</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-database skill-icon"></i>
+              <span><strong>Database:</strong> SQL, MySQL</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-globe skill-icon"></i>
+              <span><strong>Data Analysis:</strong> Numpy, Pandas,Excel</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-layer-group skill-icon"></i>
+              <span><strong>Data Visualization:</strong>Power BI, Matplotlib</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-cloud skill-icon"></i>
+              <span><strong>VersionControl:</strong> Git&Github</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-circle-nodes skill-icon"></i>
+              <span><strong>Others:</strong> Problem Solving,Soft Skills, Communication</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-list-check skill-icon"></i>
+              <span><strong>Tools:</strong> REST APIs, VsCode,Streamlit</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+    </section>
+  </main>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+</body>
+</html>
